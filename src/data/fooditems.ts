@@ -11,7 +11,7 @@ export default [
 with carom seeds. Deep-fried to perfection and served
 with a mildly sweet and tangy chutney.`,
         price: "$11.49",
-        quantity: "(150gm)",
+        quantity: "(125gm)",
         isSignature: true,
       },
       {
